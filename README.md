@@ -191,7 +191,3 @@ Access the interactive API documentation at:
 - Swagger UI: `http://localhost:8000/docs`
 - ReDoc: `http://localhost:8000/redoc`
 
-## License
-
-MIT
-
